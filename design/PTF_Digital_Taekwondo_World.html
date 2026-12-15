@@ -1,0 +1,1026 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PTF Digital Taekwondo World — Unified Taekwondo Software Ecosystem</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="82250eca57efe5dc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#006A63',
+        'success': '#0F766E',
+        'warning': '#B45309',
+        'info': '#005998',
+        'light-primary': '#903F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B45309',
+        'light-on-primary-container': '#FFF1EB',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#005998',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0072C0',
+        'light-on-tertiary-container': '#EEF3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FADDCE',
+        'light-on-surface-variant': '#564338',
+        'light-outline': '#897267',
+        'light-outline-variant': '#DDC1B3',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#FFB68E',
+        'dark-primary': '#FFB68E',
+        'dark-on-primary': '#532200',
+        'dark-primary-container': '#B45309',
+        'dark-on-primary-container': '#FFF1EB',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0072C0',
+        'dark-on-tertiary-container': '#EEF3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#564338',
+        'dark-on-surface-variant': '#DDC1B3',
+        'dark-outline': '#A48C7F',
+        'dark-outline-variant': '#564338',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#9B4500',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.9px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-16 flex items-center justify-between gap-6">
+        <a href="#top" class="flex items-center gap-3 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaIwDFldFjBmvlOMVP4xuLEb5Zw7-vRjMX-aNon7J4dkyQ40qtkoVTEN-H5YJrBCXmAOocss8-csuuo6lrcO01a8k7bVGxF07347_fJkZagYC7GfqW82fAaVSf6rJ0uK75EXu5lL9MmJ6uLLWY6c8odw9v5u4HqRVyq67D2zV8p6Qib_rWmabYDa5KF7hCmojQ_Tmagbor1bioYVTPerJR9AW_4Gs1uiPi7otsrvky4u77oLuirZJo_6s" alt="Pakistan Taekwondo Federation crest" class="w-10 h-10 rounded-full object-contain bg-light-surface-container-lowest border border-light-outline-variant p-0.5" data-stitch-original-src="2c2e83346c4c2f0e===../../uploads/logo-e61f35.png">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface leading-none" data-design-text-token="title-md">PTF Digital Taekwondo World</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">BLUEPRINT · DEC 2026</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-5">
+          <a href="#workbench" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Platform</a>
+          <a href="#athletes" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Athletes</a>
+          <a href="#news" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">News</a>
+          <a href="#modules" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Modules</a>
+          <a href="#governance" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Governance</a>
+          <a href="#architecture" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Architecture</a>
+          <a href="#roadmap" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Roadmap</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="hidden sm:inline-flex items-center gap-1 rounded bg-light-surface-container border border-light-outline-variant px-2.5 py-1">
+            <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">translate</span>
+            <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">EN · اردو · العربية</span>
+          </div>
+          <!-- COMPONENT: button-primary -->
+          <a href="#workbench" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded bg-light-primary text-light-on-primary px-4 py-2 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Inspect Modules</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Full-Bleed Arena Banner Hero -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-12 lg:py-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <div class="flex flex-wrap items-center gap-2">
+                <!-- COMPONENT: badge-status -->
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container px-2.5 py-1">
+                  <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Unified Taekwondo Ecosystem</span>
+                </span>
+                <!-- COMPONENT: badge-warning -->
+                <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 rounded-sm bg-light-surface-variant text-light-on-surface-variant px-2.5 py-1">
+                  <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Education &amp; Simulation Plan</span>
+                </span>
+              </div>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">World-class Taekwondo knowledge, 3D training, and virtual competition in one platform.</h1>
+
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">A single connected ecosystem for athletes, coaches, international referees, Kukkiwon examiners, and federations across English, Urdu, and Arabic — grounded in official WT and Kukkiwon publications.</p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <!-- COMPONENT: button-with-icon -->
+                <a href="#workbench" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded bg-light-primary text-light-on-primary px-5 py-3 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_in_ar</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Interactive Workbench</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#governance" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-5 py-3 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Review Source Hierarchy</span>
+                </a>
+              </div>
+
+              <!-- Key Metrics Bar -->
+              <div class="grid grid-cols-3 gap-4 pt-6 border-t border-light-outline-variant">
+                <div>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">16</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Core Software Modules</div>
+                </div>
+                <div>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">3</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Languages (EN · UR · AR)</div>
+                </div>
+                <div>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">26 wks</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">8-Phase Delivery Plan</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCK_SPBQSK9XvGIfgqjlEH58s7b_3my2TAcYnfQRMNqwfT-mnEx8RbYiHKUckPGV8VIFryryeYkRFL-8HcHWilJfkmx7CTv3MuDsbUobDnSgMKthqtM7u2oecFOdv3cUhyWIx9GAFHUx8iybmDcFKdUI8HpJz9WAwxljYmQ6MmanvNjk6hbTaNnVYtfqW95mrVwbzbr_k2rO9Mi6kAMZT_GOAP4v8sm7Ze-F5BZCQvoZO7uKWIOvf2sdyw" alt="Modern sunlit Taekwondo dojang with an LED display reading PAKISTAN TAEKWONDO FEDERATION" class="w-full h-80 lg:h-[420px] object-cover" data-stitch-original-src="36e200f3668621e6===/uploads/481661094_122120223452764159_38762919647-f3ec72.jpg">
+                <div class="p-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-2 bg-light-surface-container-lowest">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">THREE.JS + REACT THREE FIBER · VIRTUAL DOJANG</span>
+                  <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Web · PWA · iOS · Android</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sticky Section Rail + Deep-Dive Content -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Sticky Left Capability Index Rail -->
+          <aside class="lg:col-span-3 lg:sticky lg:top-24 rounded-md bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-4">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+              <span class="font-label text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Blueprint Index</span>
+              <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">v2026.12</span>
+            </div>
+            <nav aria-label="Blueprint sections" class="flex flex-col gap-1">
+              <a href="#workbench" class="rail-link flex items-center justify-between rounded-sm px-3 py-2 bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-lg" data-design-text-token="label-lg">
+                <span>Interactive Workbench</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#roles" class="rail-link flex items-center justify-between rounded-sm px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-lowest hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+                <span>6 User Pathways</span>
+              </a>
+              <a href="#athletes" class="rail-link flex items-center justify-between rounded-sm px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-lowest hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+                <span>Athlete Ranking &amp; Profiles</span>
+              </a>
+              <a href="#news" class="rail-link flex items-center justify-between rounded-sm px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-lowest hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+                <span>Federation News &amp; Media</span>
+              </a>
+              <a href="#modules" class="rail-link flex items-center justify-between rounded-sm px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-lowest hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+                <span>16 Core Modules</span>
+              </a>
+              <a href="#governance" class="rail-link flex items-center justify-between rounded-sm px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-lowest hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+                <span>Source &amp; Governance</span>
+              </a>
+              <a href="#architecture" class="rail-link flex items-center justify-between rounded-sm px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-lowest hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+                <span>Tech Stack &amp; AI</span>
+              </a>
+              <a href="#roadmap" class="rail-link flex items-center justify-between rounded-sm px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-lowest hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+                <span>26-Week Roadmap</span>
+              </a>
+            </nav>
+
+            <div class="pt-3 border-t border-light-outline-variant">
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Educational simulations are strictly separated from official WT competition judgments and Kukkiwon Dan certification.
+              </p>
+            </div>
+          </aside>
+
+          <!-- Main Right Editorial & Interactive Column -->
+          <div class="lg:col-span-9 flex flex-col gap-20">
+
+            <!-- 1. Interactive Module Workbench -->
+            <section id="workbench" class="scroll-mt-24 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Live Software Architecture Preview</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Four flagship simulators, one shared athlete passport</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">Switch between the core interactive engines to inspect how PTF Digital Taekwondo World pairs 3D biomechanics, rule-accurate officiating, and independent PSS education.</p>
+              </div>
+
+              <!-- COMPONENT: tabs-horizontal -->
+              <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+                <div role="tablist" aria-label="Flagship software modules" class="inline-flex flex-wrap gap-1 rounded bg-light-surface-container p-1 border border-light-outline-variant mb-6">
+                  <button role="tab" id="tab-poomsae" aria-selected="true" aria-controls="panel-poomsae" tabindex="0" class="workbench-tab rounded-sm px-4 py-2 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Poomsae 3D &amp; Pose AI</span>
+                  </button>
+                  <button role="tab" id="tab-kyorugi" aria-selected="false" aria-controls="panel-kyorugi" tabindex="-1" class="workbench-tab rounded-sm px-4 py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Kyorugi vs Virtual TKD</span>
+                  </button>
+                  <button role="tab" id="tab-pss" aria-selected="false" aria-controls="panel-pss" tabindex="-1" class="workbench-tab rounded-sm px-4 py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">KP&amp;P K2 PSS Simulator</span>
+                  </button>
+                  <button role="tab" id="tab-referee" aria-selected="false" aria-controls="panel-referee" tabindex="-1" class="workbench-tab rounded-sm px-4 py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">IR Referee Challenge</span>
+                  </button>
+                </div>
+
+                <!-- Panel 1: Poomsae 3D & Pose AI -->
+                <div role="tabpanel" id="panel-poomsae" aria-labelledby="tab-poomsae" tabindex="0" class="workbench-panel rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-6">
+                  <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-6 rounded overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCe-3AL_ltuk8qtM4xmmIq-rcwz1Jp0gAKoUzpNn1oy0jec69SfxKWb4SVIGtELOatHkFj_XmXClGUv6cUpZ7UCEaQwJC42lgGNMnrvCrazDBwy5yWcgS26hffeAUKL2ar0bEmpIan-TCcWjILKPjWiBHZ4gvKc7eQXhBsa2g4SWws71Syx3o02BrJffczHS5kBYbDf_WmqjLoJGUfO7gjxLcEddHl08AIvLvCtpK6kFLCMTJoNN-8Aow" alt="Taekwondo athlete side kick with MediaPipe pose alignment vectors" class="w-full h-64 object-cover" data-stitch-original-src="35acf5b38f07d6e8===../../images/poomsae_pose_3d.jpg">
+                    </div>
+                    <div class="md:col-span-6 flex flex-col gap-4">
+                      <div class="flex items-center justify-between">
+                        <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Taegeuk 1–8 &amp; Koryo–Ilyeo</span>
+                        <span class="rounded-sm bg-light-surface-variant text-light-on-surface-variant px-2 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">AI Practice Feedback</span>
+                      </div>
+                      <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">360° Form Breakdown &amp; MediaPipe Pose Telemetry</h3>
+                      <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Front, rear, and 360-degree 3D demonstrations paired with slow-motion stance, breathing, and Kihap cues. Pose estimation reports confidence levels with camera/lighting caveats—kept strictly separate from official judging.</p>
+                      <div class="grid grid-cols-2 gap-3 pt-2 border-t border-light-outline-variant">
+                        <div class="rounded-sm bg-light-surface-container-low p-3">
+                          <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">STANCE CONSISTENCY</div>
+                          <div class="font-headline text-title-lg text-light-secondary tabular-nums" data-design-text-token="title-lg">94.2% · High Conf.</div>
+                        </div>
+                        <div class="rounded-sm bg-light-surface-container-low p-3">
+                          <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">FORMS COVERED</div>
+                          <div class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">8 Geup · 9 Dan</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel 2: Kyorugi vs Virtual TKD -->
+                <div role="tabpanel" id="panel-kyorugi" aria-labelledby="tab-kyorugi" tabindex="0" hidden class="workbench-panel rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-6">
+                  <div class="flex flex-col gap-6">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-light-outline-variant pb-4">
+                      <div>
+                        <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Two Distinct Competition Rule Engines</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Never merged: conventional WT Kyorugi and WT Virtual Taekwondo run on isolated rulebooks.</p>
+                      </div>
+                      <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">ISOLATED RULE MODES</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-3">
+                        <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Mode 01 · Conventional Arena</span>
+                        <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">WT Kyorugi 3D Simulation</h4>
+                        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Red &amp; blue athletes executing Ap Chagi, Dollyo Chagi, Dwi Huryeo Chagi, ring control, Gam-jeom penalties, and rest periods against adaptive AI opponents.</p>
+                      </div>
+                      <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-3">
+                        <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Mode 02 · Virtual Sport</span>
+                        <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">WT Virtual Taekwondo Mode</h4>
+                        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dedicated simulation governed by the May 2025 WT Virtual Taekwondo reference regulations—preserving exact rule boundaries without custom game mechanics.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel 3: KP&P K2 PSS Simulator -->
+                <div role="tabpanel" id="panel-pss" aria-labelledby="tab-pss" tabindex="0" hidden class="workbench-panel rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-6">
+                  <div class="flex flex-col gap-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-light-outline-variant pb-4">
+                      <div>
+                        <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Independent PSS &amp; KP&amp;P K2 Education Simulator</h3>
+                        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Mock scoreboard, referee tablet, and simulated hogu/headgear/foot-sensor events for training only.</p>
+                      </div>
+                      <span class="rounded-sm bg-light-surface-variant text-light-on-surface-variant px-2.5 py-1 font-mono text-mono-sm" data-design-text-token="mono-sm">NO UNAUTHORIZED HARDWARE LINK</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                      <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-4 text-center">
+                        <div class="font-label text-label-sm uppercase text-light-tertiary" data-design-text-token="label-sm">CHONG (BLUE)</div>
+                        <div class="font-display text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">14</div>
+                        <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Gam-jeom: 1 · Trunk: 5</div>
+                      </div>
+                      <div class="rounded-sm bg-light-surface-container border border-light-outline-variant p-4 text-center flex flex-col justify-center">
+                        <div class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">ROUND 2 · SIMULATED CLOCK</div>
+                        <div class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">01:18</div>
+                        <div class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">TEST CASE: TURNING HEAD KICK</div>
+                      </div>
+                      <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-4 text-center">
+                        <div class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">HONG (RED)</div>
+                        <div class="font-display text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">11</div>
+                        <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Gam-jeom: 0 · Head: 2</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel 4: IR Referee Challenge -->
+                <div role="tabpanel" id="panel-referee" aria-labelledby="tab-referee" tabindex="0" hidden class="workbench-panel rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-6">
+                  <div class="flex flex-col gap-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Decision-Point Video Case Study &amp; IVR Workflow</h3>
+                      <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">WT KYORUGI ART. 14 · IVR CHECK</span>
+                    </div>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Match clips pause at critical moments. Trainees identify whether the technique is valid, assign Gam-jeom if applicable, choose the official hand signal, and verify against expert-reviewed answer keys.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                      <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-3">
+                        <div class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">1. Identify Action</div>
+                        <div class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Valid trunk vs. below-belt contact</div>
+                      </div>
+                      <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-3">
+                        <div class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">2. Select Hand Signal</div>
+                        <div class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kal-yeo · Gam-jeom · IVR Request</div>
+                      </div>
+                      <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-3">
+                        <div class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">3. Rule Citation</div>
+                        <div class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Section, effective date &amp; rationale</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 2. Six Primary User Pathways -->
+            <section id="roles" class="scroll-mt-24 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Role-Based Access &amp; Shared Profile</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Six connected roles on one unified platform</h2>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2">
+                  <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">child_care</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Children &amp; Beginners</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Age-appropriate supervised learning, etiquette, basic stances, and safe flexibility routines without rapid weight-loss plans.</p>
+                </article>
+                <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2">
+                  <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">emoji_events</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Competitive Athletes</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Poomsae AI pose practice, Kyorugi tactical drills, conditioning plans, and an Athlete Digital Passport.</p>
+                </article>
+                <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2">
+                  <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">co_present</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Coaches &amp; Club Admins</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Structured lesson plans, athlete progression analytics, and side-by-side video review tools.</p>
+                </article>
+                <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2">
+                  <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">gavel</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">International Referees</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Separate Kyorugi and Poomsae syllabi, IVR protest scenarios, and PSS scoring limitation training.</p>
+                </article>
+                <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2">
+                  <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">workspace_premium</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dan Candidates &amp; Examiners</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1st–9th Dan preparation, Korean theory exams, examiner scoring sheets, and QR-verified authorized records.</p>
+                </article>
+                <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2">
+                  <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">account_balance</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Federation &amp; Tournament Ops</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Role-based permissions, club management, tournament brackets, audit logs, and content version governance.</p>
+                </article>
+              </div>
+            </section>
+
+            <!-- 2B. Athlete Ranking & Profiles -->
+            <section id="athletes" class="scroll-mt-24 flex flex-col gap-6">
+              <div class="flex flex-wrap items-end justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Athlete Digital Passport &amp; National Standings</span>
+                  <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Athlete ranking &amp; verified profiles</h2>
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">Track national PTF standings, Kukkiwon Dan progression, and tournament records in one shared Athlete Digital Passport.</p>
+                </div>
+
+                <div class="inline-flex items-center gap-1 rounded bg-light-surface-container p-1 border border-light-outline-variant" role="group" aria-label="Filter athlete rankings by discipline">
+                  <button type="button" data-filter="all" class="athlete-filter-btn rounded-sm px-3 py-1.5 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">All</button>
+                  <button type="button" data-filter="kyorugi" class="athlete-filter-btn rounded-sm px-3 py-1.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Kyorugi</button>
+                  <button type="button" data-filter="poomsae" class="athlete-filter-btn rounded-sm px-3 py-1.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Poomsae</button>
+                </div>
+              </div>
+
+              <!-- Featured Athlete Digital Passport Cards -->
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+                <article data-discipline="kyorugi" class="athlete-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col justify-between gap-4">
+                  <div class="flex flex-col gap-3">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary font-headline text-title-md" data-design-text-token="title-md">HT</span>
+                      <span class="rounded-sm bg-light-secondary-container text-light-on-secondary-container px-2 py-0.5 font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">RANK #1 · PTF</span>
+                    </div>
+                    <div>
+                      <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Hamza Tariq</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kyorugi · Men&#39;s -68 kg · Islamabad Dojang</p>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2 pt-3 border-t border-light-outline-variant">
+                    <div>
+                      <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">KUKKIWON</div>
+                      <div class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">3rd Dan</div>
+                    </div>
+                    <div>
+                      <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">POINTS</div>
+                      <div class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">1,420 pts</div>
+                    </div>
+                  </div>
+                </article>
+
+                <article data-discipline="kyorugi" class="athlete-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col justify-between gap-4">
+                  <div class="flex flex-col gap-3">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-secondary text-light-on-secondary font-headline text-title-md" data-design-text-token="title-md">AK</span>
+                      <span class="rounded-sm bg-light-secondary-container text-light-on-secondary-container px-2 py-0.5 font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">RANK #1 · PTF</span>
+                    </div>
+                    <div>
+                      <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ayesha Khan</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kyorugi · Women&#39;s -57 kg · Lahore Elite</p>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2 pt-3 border-t border-light-outline-variant">
+                    <div>
+                      <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">KUKKIWON</div>
+                      <div class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">2nd Dan</div>
+                    </div>
+                    <div>
+                      <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">POINTS</div>
+                      <div class="font-label text-label-lg text-light-primary tabular-nums" data-design-text-token="label-lg">1,315 pts</div>
+                    </div>
+                  </div>
+                </article>
+
+                <article data-discipline="poomsae" class="athlete-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col justify-between gap-4">
+                  <div class="flex flex-col gap-3">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-tertiary text-light-on-tertiary font-headline text-title-md" data-design-text-token="title-md">ZM</span>
+                      <span class="rounded-sm bg-light-secondary-container text-light-on-secondary-container px-2 py-0.5 font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">RANK #1 · PTF</span>
+                    </div>
+                    <div>
+                      <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Zainab Malik</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Recognized Poomsae · U-30 · Karachi Club</p>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2 pt-3 border-t border-light-outline-variant">
+                    <div>
+                      <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">KUKKIWON</div>
+                      <div class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">4th Dan</div>
+                    </div>
+                    <div>
+                      <div class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">FORM AVG</div>
+                      <div class="font-label text-label-lg text-light-secondary tabular-nums" data-design-text-token="label-lg">8.46 / 10</div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <!-- PTF National Ranking Table -->
+              <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                      <th class="py-3 px-4 font-label text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Rank</th>
+                      <th class="py-3 px-4 font-label text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Athlete</th>
+                      <th class="py-3 px-4 font-label text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Division</th>
+                      <th class="py-3 px-4 font-label text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Grade</th>
+                      <th class="py-3 px-4 font-label text-label-md uppercase text-light-on-surface text-right" data-design-text-token="label-md">Points</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant font-body text-body-sm">
+                    <tr data-discipline="kyorugi" class="athlete-row">
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-primary tabular-nums">01</td>
+                      <td class="py-3 px-4 font-medium text-light-on-surface">Hamza Tariq · Islamabad</td>
+                      <td class="py-3 px-4 text-light-on-surface-variant">Kyorugi Men&#39;s -68 kg</td>
+                      <td class="py-3 px-4 text-light-on-surface">3rd Dan</td>
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-on-surface text-right tabular-nums">1,420</td>
+                    </tr>
+                    <tr data-discipline="kyorugi" class="athlete-row">
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-primary tabular-nums">02</td>
+                      <td class="py-3 px-4 font-medium text-light-on-surface">Ayesha Khan · Lahore</td>
+                      <td class="py-3 px-4 text-light-on-surface-variant">Kyorugi Women&#39;s -57 kg</td>
+                      <td class="py-3 px-4 text-light-on-surface">2nd Dan</td>
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-on-surface text-right tabular-nums">1,315</td>
+                    </tr>
+                    <tr data-discipline="poomsae" class="athlete-row">
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-secondary tabular-nums">03</td>
+                      <td class="py-3 px-4 font-medium text-light-on-surface">Zainab Malik · Karachi</td>
+                      <td class="py-3 px-4 text-light-on-surface-variant">Recognized Poomsae U-30</td>
+                      <td class="py-3 px-4 text-light-on-surface">4th Dan</td>
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-on-surface text-right tabular-nums">1,280</td>
+                    </tr>
+                    <tr data-discipline="kyorugi" class="athlete-row">
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">04</td>
+                      <td class="py-3 px-4 font-medium text-light-on-surface">Bilal Ahmed · Peshawar</td>
+                      <td class="py-3 px-4 text-light-on-surface-variant">Kyorugi Men&#39;s -80 kg</td>
+                      <td class="py-3 px-4 text-light-on-surface">2nd Dan</td>
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-on-surface text-right tabular-nums">1,190</td>
+                    </tr>
+                    <tr data-discipline="poomsae" class="athlete-row">
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-secondary tabular-nums">05</td>
+                      <td class="py-3 px-4 font-medium text-light-on-surface">Saad Qureshi · Rawalpindi</td>
+                      <td class="py-3 px-4 text-light-on-surface-variant">Freestyle Poomsae O-17</td>
+                      <td class="py-3 px-4 text-light-on-surface">3rd Dan</td>
+                      <td class="py-3 px-4 font-mono text-mono-sm text-light-on-surface text-right tabular-nums">1,145</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- 2C. Federation News & Media Gallery -->
+            <section id="news" class="scroll-mt-24 flex flex-col gap-6">
+              <div class="flex flex-wrap items-end justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">PTF Dispatch &amp; Visual Archive</span>
+                  <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Federation news &amp; media gallery</h2>
+                  <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">Official updates, national championship highlights, referee seminars, and Kukkiwon Dan examination coverage.</p>
+                </div>
+
+                <div class="inline-flex items-center gap-1 rounded bg-light-surface-container p-1 border border-light-outline-variant" role="group" aria-label="Filter federation news by category">
+                  <button type="button" data-news-filter="all" class="news-filter-btn rounded-sm px-3 py-1.5 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">All</button>
+                  <button type="button" data-news-filter="championships" class="news-filter-btn rounded-sm px-3 py-1.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Championships</button>
+                  <button type="button" data-news-filter="refereeing" class="news-filter-btn rounded-sm px-3 py-1.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Refereeing</button>
+                  <button type="button" data-news-filter="dan-exams" class="news-filter-btn rounded-sm px-3 py-1.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Dan Exams</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5 items-stretch">
+                <article data-news-category="championships" class="news-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJJ7DajiqkRmv62VneW1NLp0eZM_bozNKAMA9PAlbDuuM6vr8VmeipUT3nqZ5u_3RO1DLfQX1teohPZVeUbVo1ksmYAo4PeDeGfVXEvLQDI2ptQeMeWMfdIZU65ZA9tqGKW6gBpNElZlNS_PaxwBhLfRwugYq5Yf-Nr7grvOKjNzF5G00LV4qB5SbzvCoMGRaul0S2-fK66Tj8OdslN88CXtXf_gwVVweHzIf-PoSlR9UBigwGipuJEu78XVK6kF3uRPUL" alt="Taekwondo athletes sparring with electronic hogu protectors at a national championship" class="w-full h-44 object-cover border-b border-light-outline-variant" data-stitch-original-src="e1bc55a6fc06b114===../../images/news_national_championship.jpg">
+                  <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-mono text-mono-sm text-light-primary uppercase" data-design-text-token="mono-sm">Championships</span>
+                        <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Dec 2026</span>
+                      </div>
+                      <h3 class="font-title text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">National Senior Kyorugi &amp; Poomsae Trials — Islamabad</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Provincial squads competed at Jinnah Stadium using bracket tracking and digital match archives.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article data-news-category="refereeing" class="news-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDH6Mvq_kAlRnVuOIBeN3nVJGlgu2mY7OtLZHRpsVeXU6ud_1OStaDKFHLcVEhxTnGwDCPhLDUVUbBGm87sflA4zoKwWz6txIoIap7XQbve43osMWiH0IkevYBh3wqOeE0-aLROOqzpO2QLyLWmhQ9U0CYXXpZXcqZQ_R4AbW3iVhwd5wIhxN19qiS-6Ek4qWMNYnp-21D3wxESDsGkX2jI3I1sIAyW7ObXAC06gvxkLj1sOsFThl9mWmcIattq" alt="International Taekwondo referees reviewing instant video replay during a technical seminar" class="w-full h-44 object-cover border-b border-light-outline-variant" data-stitch-original-src="a06ccee2c37ef52f===../../images/news_referee_seminar.jpg">
+                  <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Refereeing</span>
+                        <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Nov 2026</span>
+                      </div>
+                      <h3 class="font-title text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">WT Rules &amp; IVR Calibration Workshop for National IRs</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Referees completed decision-point video case studies covering Gam-jeom criteria and PSS review.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article data-news-category="dan-exams" class="news-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKryXneGeWtC6uz3Z4uLg1eMRAVw12IG88mkChVwSWH6eeiZk68t4LKEicG7WWX6ABi-Qae8bx3U44EBfAAOS92_iai_INw1GLrq8wn7kfWfpZ9EfGw5xNLIuPWxX3-F0nWxF-q4cTFZF9imiw6ZXhEYuYqkl8g__pqoJkZdWoePmsZnfWXMTARN55H-yfzNnvM_wdaBAGMJZNmEJ5lhjdPPW84Au0fzxcKlKBkn_9SlWfExTwrOod6KekQQ" alt="Black-belt candidates performing synchronized Poomsae forms during a Kukkiwon Dan promotion exam" class="w-full h-44 object-cover border-b border-light-outline-variant" data-stitch-original-src="87a960361fcfce44===../../images/news_dan_promotion.jpg">
+                  <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+                    <div class="flex flex-col gap-2">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Dan Exams</span>
+                        <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Oct 2026</span>
+                      </div>
+                      <h3 class="font-title text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">Kukkiwon 1st–5th Dan Promotion Test &amp; Examiner Review</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Candidates were assessed on Taegeuk and Black-Belt Poomsae, terminology, and Kyorugi fundamentals.</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <!-- 3. All 16 Core Software Modules -->
+            <section id="modules" class="scroll-mt-24 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Master Development Brief</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">All 16 core software modules</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">Organized across Knowledge, 3D Academies, Officiating &amp; Hardware Simulation, and Federation Administration.</p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-3">
+                  <div class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Knowledge &amp; AI Coaching</div>
+                  <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface">
+                    <li><strong>1. World Taekwondo Knowledge Centre</strong> — Versioned rules, terminology &amp; source dates</li>
+                    <li><strong>15. AI Taekwondo Master</strong> — Curated Gemini RAG assistant with rule citations</li>
+                    <li><strong>10. Fitness, Flexibility &amp; Conditioning</strong> — Age-safe high-kick &amp; agility plans</li>
+                    <li><strong>11. Taekwondo Nutrition AI</strong> — Healthy athlete weight-management literacy</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-3">
+                  <div class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Technical &amp; 3D Academies</div>
+                  <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface">
+                    <li><strong>2. Complete Kukkiwon Poomsae Academy</strong> — 360° forms &amp; MediaPipe pose feedback</li>
+                    <li><strong>3. Kyorugi Technical Training Academy</strong> — Kicks, footwork, tactics &amp; drills</li>
+                    <li><strong>4. WT Virtual Taekwondo Competition</strong> — Dedicated May 2025 Virtual TKD rules</li>
+                    <li><strong>5. Realistic 3D Kyorugi Game</strong> — AI opponents, arena &amp; replay analytics</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-3">
+                  <div class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">Officiating, Dan &amp; PSS</div>
+                  <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface">
+                    <li><strong>6. International Referee Training &amp; Exam</strong> — Kyorugi &amp; Poomsae case studies</li>
+                    <li><strong>7. Kukkiwon Geup, Poom &amp; Dan Academy</strong> — Beginner to 9th Dan pathway</li>
+                    <li><strong>8. Dan Promotion Exam Preparation</strong> — Eligibility, theory &amp; scoring sheets</li>
+                    <li><strong>9. KP&amp;P K2 &amp; Electronic PSS Simulator</strong> — Independent scoring education</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-3">
+                  <div class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">Clubs, Events &amp; Governance</div>
+                  <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface">
+                    <li><strong>12. Coach &amp; Instructor Academy</strong> — Lesson plans &amp; instructional resources</li>
+                    <li><strong>13. Competition &amp; Tournament Management</strong> — Registration, brackets &amp; schedules</li>
+                    <li><strong>14. Athlete Digital Passport</strong> — Belt/Dan history, progress &amp; achievements</li>
+                    <li><strong>16. Federation Administration Dashboard</strong> — Multi-role permissions &amp; audit logs</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <!-- 4. Governance & Source Hierarchy Table -->
+            <section id="governance" class="scroll-mt-24 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Accuracy, Copyright &amp; Source Hierarchy</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Official authority vs. software simulation</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">The platform never invents rule citations, official Kukkiwon certification, or unauthorized hardware compatibility.</p>
+              </div>
+
+              <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                      <th class="py-3.5 px-4 font-label text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Domain</th>
+                      <th class="py-3.5 px-4 font-label text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Governing / Reference Source</th>
+                      <th class="py-3.5 px-4 font-label text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Platform Boundary</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant font-body text-body-sm">
+                    <tr>
+                      <td class="py-3.5 px-4 font-medium text-light-on-surface">Competition &amp; Virtual Rules</td>
+                      <td class="py-3.5 px-4 text-light-on-surface-variant">World Taekwondo (WT) · 2024 Poomsae &amp; May 2025 Virtual TKD refs</td>
+                      <td class="py-3.5 px-4 text-light-secondary">Version-controlled library; escalates disputed rulings to human IRs</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 px-4 font-medium text-light-on-surface">Dan Promotion &amp; Curriculum</td>
+                      <td class="py-3.5 px-4 text-light-on-surface-variant">Kukkiwon &amp; Kukkiwon TCON · Korea Taekwondo Association</td>
+                      <td class="py-3.5 px-4 text-light-secondary">Prepares candidates &amp; examiners; never awards official Dan ranks</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 px-4 font-medium text-light-on-surface">PSS &amp; Scoring Hardware</td>
+                      <td class="py-3.5 px-4 text-light-on-surface-variant">KP&amp;P K2 &amp; Daedo public documentation</td>
+                      <td class="py-3.5 px-4 text-light-secondary">Independent educational simulator; requires written OEM permission for hardware</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 px-4 font-medium text-light-on-surface">Workflow &amp; UX Benchmarks</td>
+                      <td class="py-3.5 px-4 text-light-on-surface-variant">Taekwondo Canada · TKDflow · Stream Taekwondo · Paak</td>
+                      <td class="py-3.5 px-4 text-light-secondary">Inform product UX only; never treated as governing rule authorities</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- 5. Technical Architecture & AI Guardrails -->
+            <section id="architecture" class="scroll-mt-24 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">Recommended Technical Stack</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Modern web, 3D WebGL, and curated AI architecture</h2>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-1.5">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">FRONTEND &amp; PWA</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">React + TypeScript + Tailwind</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Responsive web and offline-ready PWA with EN, UR, and RTL Arabic support.</p>
+                </div>
+                <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-1.5">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">3D &amp; ARENA ENGINE</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Three.js + React Three Fiber</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Interactive 360° dojang, animated techniques, and competition arenas.</p>
+                </div>
+                <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-1.5">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">AI &amp; POSE VISION</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Gemini API + MediaPipe Pose</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Curated knowledge citations and biomechanical movement feedback.</p>
+                </div>
+                <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-1.5">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">DATA &amp; AUTH</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Supabase + PostgreSQL</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Role-based permissions, audit logs, brackets, and rule versions.</p>
+                </div>
+                <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-1.5">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MEDIA DELIVERY</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Object Storage + CDN</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Licensed video references, match clips, and international edge delivery.</p>
+                </div>
+                <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-1.5">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">EDGE &amp; MOBILE</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Vercel + Cloudflare + Native</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PWA first, followed by Android and iOS wrappers or native clients.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- 6. Interactive 8-Phase Development Roadmap Inspector -->
+            <section id="roadmap" class="scroll-mt-24 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">26-Week Indicative Delivery Plan</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Phased rollout from core learning to 3D arena</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">Select any phase to inspect its scope. Release 1 prioritizes authentication, Knowledge Centre, Poomsae, and Kyorugi on a schema ready for 3D and AI.</p>
+              </div>
+
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                <div class="lg:col-span-5 flex flex-col gap-2" role="tablist" aria-label="Development roadmap phases">
+                  <button type="button" data-phase="1" class="phase-btn text-left rounded-sm px-4 py-3 bg-light-surface-container-lowest border border-light-primary text-light-on-surface flex items-center justify-between transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Phase 1 · Knowledge Centre &amp; Rules</span>
+                    <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Wks 1–3</span>
+                  </button>
+                  <button type="button" data-phase="2" class="phase-btn text-left rounded-sm px-4 py-3 bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-between transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Phase 2 · Poomsae Academy</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">Wks 4–6</span>
+                  </button>
+                  <button type="button" data-phase="3" class="phase-btn text-left rounded-sm px-4 py-3 bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-between transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Phase 3 · Kyorugi Academy</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">Wks 7–9</span>
+                  </button>
+                  <button type="button" data-phase="4" class="phase-btn text-left rounded-sm px-4 py-3 bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-between transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Phase 4 · Kukkiwon Dan Prep</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">Wks 10–11</span>
+                  </button>
+                  <button type="button" data-phase="5" class="phase-btn text-left rounded-sm px-4 py-3 bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-between transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Phase 5 · International Referee</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">Wks 12–13</span>
+                  </button>
+                  <button type="button" data-phase="6" class="phase-btn text-left rounded-sm px-4 py-3 bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-between transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Phase 6 · PSS / KP&amp;P K2 Sim</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">Wks 14–15</span>
+                  </button>
+                  <button type="button" data-phase="7" class="phase-btn text-left rounded-sm px-4 py-3 bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-between transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Phase 7 · 3D Virtual TKD Arena</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">Wks 16–22</span>
+                  </button>
+                  <button type="button" data-phase="8" class="phase-btn text-left rounded-sm px-4 py-3 bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface flex items-center justify-between transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Phase 8 · AI, QA &amp; Security</span>
+                    <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">Wks 23–26</span>
+                  </button>
+                </div>
+
+                <div class="lg:col-span-7 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4">
+                  <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+                    <span id="phase-weeks" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">WEEKS 1–3 · FOUNDATION</span>
+                    <span class="rounded-sm bg-light-secondary-container text-light-on-secondary-container px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">Release 1 Core</span>
+                  </div>
+                  <h3 id="phase-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Knowledge Centre, Content Admin &amp; Rules Library</h3>
+                  <p id="phase-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Establish Supabase + PostgreSQL multi-role authentication, version-controlled WT and Kukkiwon rulebooks (title, issuing org, effective date, superseded status), and multilingual content administration for English, Urdu, and Arabic.
+                  </p>
+                  <div class="pt-3 border-t border-light-outline-variant flex flex-wrap gap-2" id="phase-tags">
+                    <span class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-2.5 py-1 font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Supabase Auth</span>
+                    <span class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-2.5 py-1 font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Versioned Rules</span>
+                    <span class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-2.5 py-1 font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Audit Logs</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaIwDFldFjBmvlOMVP4xuLEb5Zw7-vRjMX-aNon7J4dkyQ40qtkoVTEN-H5YJrBCXmAOocss8-csuuo6lrcO01a8k7bVGxF07347_fJkZagYC7GfqW82fAaVSf6rJ0uK75EXu5lL9MmJ6uLLWY6c8odw9v5u4HqRVyq67D2zV8p6Qib_rWmabYDa5KF7hCmojQ_Tmagbor1bioYVTPerJR9AW_4Gs1uiPi7otsrvky4u77oLuirZJo_6s" alt="Pakistan Taekwondo Federation crest" class="w-9 h-9 rounded-full object-contain bg-light-surface-container-lowest border border-light-outline-variant p-0.5 shrink-0" data-stitch-original-src="2c2e83346c4c2f0e===../../uploads/logo-e61f35.png">
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">PTF Digital Taekwondo World</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Strategic Software &amp; UI/UX Blueprint · Not an official WT or Kukkiwon publication.</span>
+          </div>
+        </div>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">EN · اردو · العربية · PWA READY</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Workbench Tabs
+      const tabs = document.querySelectorAll('.workbench-tab');
+      const panels = document.querySelectorAll('.workbench-panel');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+            t.classList.add('text-light-on-surface-variant');
+          });
+          panels.forEach(function (p) { p.hidden = true; });
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          tab.classList.remove('text-light-on-surface-variant');
+          const target = document.getElementById(tab.getAttribute('aria-controls'));
+          if (target) target.hidden = false;
+        });
+      });
+
+      // Roadmap Phase Inspector
+      const phaseData = {
+        1: { weeks: 'WEEKS 1–3 · FOUNDATION', title: 'Knowledge Centre, Content Admin & Rules Library', desc: 'Establish Supabase + PostgreSQL multi-role authentication, version-controlled WT and Kukkiwon rulebooks (title, issuing org, effective date, superseded status), and multilingual content administration for English, Urdu, and Arabic.', tags: ['Supabase Auth', 'Versioned Rules', 'Audit Logs'] },
+        2: { weeks: 'WEEKS 4–6 · FORMS', title: 'Poomsae Academy & Learning Progress', desc: 'Deliver structured lessons for Taegeuk 1–8 and Black-Belt Poomsae (Koryo through Ilyeo) with slow-motion breakdowns, Korean terminology, belt-level quizzes, and Athlete Digital Passport tracking.', tags: ['Taegeuk 1–8', '9 Dan Forms', 'Progress Tracking'] },
+        3: { weeks: 'WEEKS 7–9 · SPARRING', title: 'Kyorugi Technical Training Academy', desc: 'Build basic and advanced kick libraries, footwork drills, tactical ring-control modules, conditioning plans, and match performance review tools.', tags: ['Kicks & Footwork', 'Tactical Drills', 'Conditioning'] },
+        4: { weeks: 'WEEKS 10–11 · PROMOTION', title: 'Kukkiwon Dan Preparation & Examiner Workflows', desc: 'Launch 1st–9th Dan preparation pathways, eligibility checklists, Korean theory examinations, examiner scoring sheets, and QR-verified authorized certificate tracking.', tags: ['1st–9th Dan Prep', 'Examiner Sheets', 'QR Verification'] },
+        5: { weeks: 'WEEKS 12–13 · OFFICIATING', title: 'International Referee Academy', desc: 'Separate Kyorugi and Poomsae referee tracks featuring decision-point video pauses, hand-signal selection, IVR protest workflows, and expert-reviewed rule citations.', tags: ['Kyorugi & Poomsae', 'IVR Scenarios', 'Rule Citations'] },
+        6: { weeks: 'WEEKS 14–15 · SIMULATION', title: 'PSS / KP&P K2 Education & Independent Simulator', desc: 'Interactive electronic protector simulator covering hogu, headgear, foot sensors, mock referee tablet, and live scoreboard without unauthorized hardware connections.', tags: ['Mock Referee Tablet', 'Scoring Zones', 'Test Cases'] },
+        7: { weeks: 'WEEKS 16–22 · 3D ARENA', title: '3D Virtual Taekwondo & Competition Arena', desc: 'Three.js and React Three Fiber 3D dojang, animated athletes, AI opponents, tournament brackets, and strictly separated WT Virtual Taekwondo vs. conventional Kyorugi modes.', tags: ['Three.js / R3F', 'Virtual TKD Mode', 'AI Opponents'] },
+        8: { weeks: 'WEEKS 23–26 · INTELLIGENCE', title: 'AI Integration, QA, Security & Release Prep', desc: 'Integrate Gemini AI Knowledge Assistant with strict source-citation guardrails, MediaPipe Pose feedback with confidence scores, child-safety safeguards, and security audits.', tags: ['Gemini RAG', 'MediaPipe Pose', 'Child-Safety QA'] }
+      };
+
+      const phaseBtns = document.querySelectorAll('.phase-btn');
+      const pWeeks = document.getElementById('phase-weeks');
+      const pTitle = document.getElementById('phase-title');
+      const pDesc = document.getElementById('phase-desc');
+      const pTags = document.getElementById('phase-tags');
+
+      phaseBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const id = btn.getAttribute('data-phase');
+          const d = phaseData[id];
+          if (!d) return;
+          phaseBtns.forEach(function (b) {
+            b.classList.remove('bg-light-surface-container-lowest', 'border-light-primary', 'text-light-on-surface');
+            b.classList.add('bg-light-surface-container-low', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          });
+          btn.classList.add('bg-light-surface-container-lowest', 'border-light-primary', 'text-light-on-surface');
+          btn.classList.remove('bg-light-surface-container-low', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          pWeeks.textContent = d.weeks;
+          pTitle.textContent = d.title;
+          pDesc.textContent = d.desc;
+          pTags.innerHTML = d.tags.map(function (tag) {
+            return '<span class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-2.5 py-1 font-mono text-mono-sm text-light-on-surface">' + tag + '</span>';
+          }).join('');
+        });
+      });
+
+      // Athlete Ranking & Profiles Discipline Filter
+      const filterBtns = document.querySelectorAll('.athlete-filter-btn');
+      const athleteCards = document.querySelectorAll('.athlete-card');
+      const athleteRows = document.querySelectorAll('.athlete-row');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const discipline = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+            b.classList.add('text-light-on-surface-variant');
+          });
+          btn.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          btn.classList.remove('text-light-on-surface-variant');
+
+          athleteCards.forEach(function (card) {
+            card.hidden = discipline !== 'all' && card.getAttribute('data-discipline') !== discipline;
+          });
+          athleteRows.forEach(function (row) {
+            row.hidden = discipline !== 'all' && row.getAttribute('data-discipline') !== discipline;
+          });
+        });
+      });
+
+      // Federation News & Media Gallery Filter
+      const newsFilterBtns = document.querySelectorAll('.news-filter-btn');
+      const newsCards = document.querySelectorAll('.news-card');
+
+      newsFilterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const category = btn.getAttribute('data-news-filter');
+          newsFilterBtns.forEach(function (b) {
+            b.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+            b.classList.add('text-light-on-surface-variant');
+          });
+          btn.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          btn.classList.remove('text-light-on-surface-variant');
+
+          newsCards.forEach(function (card) {
+            card.hidden = category !== 'all' && card.getAttribute('data-news-category') !== category;
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "PTF Digital Taekwondo World",
+  "description": "Unified Taekwondo software ecosystem blueprint with interactive 3D Poomsae pose telemetry, Kyorugi vs. Virtual Taekwondo rules, KP&P K2 PSS simulator, IR referee challenge, athlete digital passports, and a 26-week delivery roadmap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
